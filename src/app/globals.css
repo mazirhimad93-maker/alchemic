@@ -1,0 +1,53 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 231 25% 6%;
+    --foreground: 0 0% 100%;
+    --card: 231 25% 10%;
+    --card-foreground: 0 0% 100%;
+    --popover: 231 25% 10%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 248 64% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 233 22% 23%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 233 22% 15%;
+    --muted-foreground: 233 10% 70%;
+    --accent: 248 64% 61%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 233 22% 20%;
+    --input: 233 22% 20%;
+    --ring: 248 64% 61%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased selection:bg-primary/30 selection:text-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline tracking-tight;
+  }
+}
+
+.glass-morphism {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at center, rgba(111, 95, 217, 0.15) 0%, transparent 70%);
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
